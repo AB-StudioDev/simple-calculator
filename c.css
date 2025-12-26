@@ -1,0 +1,35 @@
+
+.container {
+    background: white;
+    width: 330px;
+    border: 2.4px solid black;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 10 10px 25px rgba(60, 54, 54, 0.15);
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    border: 4px solid black;
+}
+button{
+    font-size: large;
+    height: 58px;
+    width: 58px;
+    border-radius: 12px;
+    border: 3.6px solid black;
+}
+#result{
+padding-top: 15px;
+   width: 330px;
+   border-radius: 10px;
+   border: 4px solid black;
+padding-left: -434px;
+font-size: 50px;
+}
